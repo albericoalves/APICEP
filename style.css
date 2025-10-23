@@ -1,0 +1,44 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+.conteiner-geral{
+    
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+
+}
+
+.lado-esquerdo{
+
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(210, 32, 32);
+    background-image: url("./assets/R.jpg");
+    
+}
+
+.lado-direito{
+
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(150, 150, 235);
+}
+
+.cep{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 500px;
+    gap:8px;
+}
